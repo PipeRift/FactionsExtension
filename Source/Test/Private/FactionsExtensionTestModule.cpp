@@ -2,4 +2,12 @@
 
 #include "FactionsExtensionTestModule.h"
 
+#include "Automatron.h"
+
+
 IMPLEMENT_MODULE(FFactionsExtensionTestModule, FactionsExtensionTest);
+
+void FFactionsExtensionTestModule::StartupModule()
+{
+	Automatron::RegisterSpecs();
+}

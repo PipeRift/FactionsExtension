@@ -4,8 +4,8 @@
 
 #include <Faction.h>
 #include <PropertyHandle.h>
-#include <SSearchableComboBox.h>
 #include <Widgets/DeclarativeSyntaxSupport.h>
+#include <Widgets/Input/SSearchableComboBox.h>
 #include <Widgets/SCompoundWidget.h>
 
 

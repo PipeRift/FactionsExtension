@@ -31,7 +31,6 @@ public class FactionsExtensionEditor : ModuleRules
             "Settings",
             "Slate",
             "SlateCore",
-            "ToolWidgets",
             "UnrealEd",
             "Projects"
 			// ... add private dependencies that you statically link with here ...
