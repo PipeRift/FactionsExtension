@@ -18,17 +18,20 @@
     {
       "Name": "FactionsExtension",
       "Type": "Runtime",
-      "LoadingPhase": "PreDefault"
+      "LoadingPhase": "PreDefault",
+      "PlatformAllowList": [ "Win64", "Mac", "IOS", "Android", "Linux" ]
     },
     {
       "Name": "FactionsExtensionEditor",
       "Type": "Editor",
-      "LoadingPhase": "PostEngineInit"
+      "LoadingPhase": "PostEngineInit",
+      "PlatformAllowList": [ "Win64", "Mac", "Linux" ]
     },
     {
       "Name": "FactionsExtensionTest",
       "Type": "Editor",
-      "LoadingPhase": "PreDefault"
+      "LoadingPhase": "PreDefault",
+      "PlatformAllowList": [ "Win64", "Mac", "Linux" ]
     }
   ]
 }
